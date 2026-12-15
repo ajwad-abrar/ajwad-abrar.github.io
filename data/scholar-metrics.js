@@ -4,5 +4,5 @@ window.scholarMetrics = {
   "citations": 162,
   "h_index": 6,
   "i10_index": 4,
-  "updated_at": "2026-12-14 19:27:32 UTC"
+  "updated_at": "2026-12-15 23:16:13 UTC"
 };
