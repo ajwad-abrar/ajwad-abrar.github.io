@@ -1,8 +1,8 @@
 window.scholarMetrics = {
   "author_id": "GQObpIcAAAAJ",
   "profile_url": "https://scholar.google.com/citations?user=GQObpIcAAAAJ&hl=en",
-  "citations": 177,
+  "citations": 178,
   "h_index": 7,
   "i10_index": 4,
-  "updated_at": "2026-12-31 11:06:40 UTC"
+  "updated_at": "2027-01-01 11:13:49 UTC"
 };
